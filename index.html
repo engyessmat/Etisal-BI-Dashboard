@@ -1,0 +1,1321 @@
+<html lang="en"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjEyNDIwNWRjNjYzMGQwMGYzOWIxODY4ZDRmYWI3NTc1N2Y0ZGI0OTAiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjUxMTEzMDEyODY0MTE3MjA2NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzEyMGFkYmE4NDg5OWQzZDVfZXRpc2FsX3JldGFpbF9kYXNoYm9hcmQuaHRtbC0yOTMifSwiZXhwIjoxNzY3MTAxMTI3LCJpYXQiOjE3NjcwOTc1MjcsImFsZyI6IlJTMjU2In0.XnUhgU_eLeUennzYEu9biKs6Wb7JQqCBnl-UMBpMJZu0_h7qgaD5dIezULIxqfvIXqc4a3jATIJlElKAflPEm2GvO3fDoEuV2M07a33YXpYnMJE2zHr5UmOgxKz9HEM8-rot_-hS7gGU1OeJcQ82Qe5ixocCXJC54joDBfTRxpyWTnA7w9Phbq2cnpivnvwRdJNW1uID8N5tuXDeJYoFpmi3EkUcTeGBU-qR-6O4JIlCVtthvF9qcvfntiBnNE527IyHVhBGaFDXIQTEeNpV8G05lcuPQKhACTmkEeSqounqeKTuLgeDGzLiVQ6qntxz7EDxKX4Md6-SDW8IiH6C1Q","c_120adba84899d3d5_etisal_retail_dashboard.html-293")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etisal Retail Executive Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8fafc; }
+        .card { background: white; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; }
+        .metric-value { font-size: 1.5rem; font-weight: 700; color: #0f172a; }
+        .metric-label { font-size: 0.75rem; color: #64748b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+        
+        /* Modal & Overlay */
+        .modal-overlay { background-color: rgba(15, 23, 42, 0.8); backdrop-filter: blur(4px); }
+        .hidden { display: none !important; }
+        
+        /* Table Styles */
+        th { background-color: #f1f5f9; color: #475569; font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
+        td { font-size: 0.875rem; color: #334155; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        /* Toast Notification */
+        #toast {
+            visibility: hidden;
+            min-width: 250px; 
+            background-color: #333; 
+            color: #fff; 
+            text-align: center; 
+            border-radius: 4px; 
+            padding: 16px; 
+            position: fixed; 
+            z-index: 200; 
+            left: 50%; 
+            bottom: 30px; 
+            transform: translateX(-50%);
+            opacity: 0;
+            transition: opacity 0.3s, bottom 0.3s;
+        }
+        #toast.show {
+            visibility: visible;
+            opacity: 1;
+            bottom: 50px;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.left-0{left:0px}.right-0{right:0px}.z-50{z-index:50}.z-\[60\]{z-index:60}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.ml-auto{margin-left:auto}.mr-1{margin-right:0.25rem}.mr-2{margin-right:0.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-4{height:1rem}.h-64{height:16rem}.h-\[80vh\]{height:80vh}.max-h-\[80vh\]{max-height:80vh}.min-h-screen{min-height:100vh}.w-32{width:8rem}.w-4{width:1rem}.w-auto{width:auto}.w-full{width:100%}.w-6{width:1.5rem}.min-w-full{min-width:100%}.max-w-\[1600px\]{max-width:1600px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-\[120px\]{max-width:120px}.max-w-\[150px\]{max-width:150px}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.divide-slate-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-indigo-500{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.border-orange-500{--tw-border-opacity:1;border-color:rgb(249 115 22 / var(--tw-border-opacity, 1))}.border-pink-500{--tw-border-opacity:1;border-color:rgb(236 72 153 / var(--tw-border-opacity, 1))}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.border-red-500{--tw-border-opacity:1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-pink-50{--tw-bg-opacity:1;background-color:rgb(253 242 248 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:0.25rem}.pl-10{padding-left:2.5rem}.pr-8{padding-right:2rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-indigo-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-orange-500{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-pink-500{--tw-text-opacity:1;color:rgb(236 72 153 / var(--tw-text-opacity, 1))}.text-purple-500{--tw-text-opacity:1;color:rgb(168 85 247 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-blue-800:hover{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.hover\:text-red-700:hover{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}}@media (min-width: 768px){.md\:mt-0{margin-top:0px}.md\:w-32{width:8rem}.md\:w-36{width:9rem}.md\:w-40{width:10rem}.md\:w-auto{width:auto}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:p-6{padding:1.5rem}}@media (min-width: 1024px){.lg\:col-span-1{grid-column:span 1 / span 1}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:p-8{padding:2rem}}@media (min-width: 1280px){.xl\:grid-cols-7{grid-template-columns:repeat(7, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-50 min-h-screen">
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast"><i class="fas fa-check-circle mr-2"></i>Action Successful!</div>
+
+    <!-- HIDDEN FILE INPUT FOR IMPORT -->
+    <input type="file" id="csvInput" accept=".csv" class="hidden" onchange="importCSV(this)">
+
+    <!-- MAIN APP CONTENT -->
+    <div id="app-content" class="p-4 md:p-6 lg:p-8 max-w-[1600px] mx-auto">
+
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-800 tracking-tight">Etisal <span class="text-blue-600">BI Dashboard</span></h1>
+                <p class="text-slate-500 text-sm mt-1">Retail Performance, Inventory Health &amp; Margin Analysis</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="openModal('entry-modal')" class="bg-emerald-600 text-white px-4 py-2 rounded hover:bg-emerald-700 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-plus mr-2"></i> Add Data
+                </button>
+                <button onclick="openModal('customize-modal')" class="bg-slate-700 text-white px-4 py-2 rounded hover:bg-slate-800 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-sliders-h mr-2"></i> Customize View
+                </button>
+                <button onclick="openModal('share-modal')" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-share-alt mr-2"></i> Share
+                </button>
+                <button onclick="triggerImport()" class="bg-white border border-slate-300 text-slate-700 px-4 py-2 rounded hover:bg-slate-50 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-file-upload mr-2"></i> Import
+                </button>
+                <button onclick="exportData()" class="bg-white border border-slate-300 text-slate-700 px-4 py-2 rounded hover:bg-slate-50 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-file-download mr-2"></i> Export
+                </button>
+                <button onclick="downloadDashboard()" class="bg-slate-700 text-white px-4 py-2 rounded hover:bg-slate-800 shadow-sm text-sm font-medium transition-colors">
+                    <i class="fas fa-download mr-2"></i> Save App
+                </button>
+            </div>
+        </div>
+
+        <!-- Filters & Settings -->
+        <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 mb-6 flex flex-col gap-4">
+            
+            <!-- Time Filters (NEW) -->
+            <div class="flex items-center gap-4 w-full flex-wrap bg-slate-50 p-3 rounded border border-slate-100">
+                <div class="text-xs font-bold text-slate-500 uppercase mr-2 flex items-center"><i class="fas fa-calendar-alt mr-2"></i> Time Period:</div>
+                
+                <div class="relative w-32">
+                    <select id="filterYear" onchange="renderDashboard()" class="w-full appearance-none bg-white border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:border-blue-500 text-sm"><option value="All">Year: All</option><option value="2024">2024</option></select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-chevron-down text-xs"></i></div>
+                </div>
+
+                <div class="relative w-32">
+                    <select id="filterMonth" onchange="renderDashboard()" class="w-full appearance-none bg-white border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:border-blue-500 text-sm">
+                        <option value="All">Month: All</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-chevron-down text-xs"></i></div>
+                </div>
+
+                <div class="relative w-auto">
+                    <input type="date" id="filterDate" onchange="renderDashboard()" class="w-full border border-slate-300 text-slate-700 py-2 px-3 rounded leading-tight focus:outline-none focus:border-blue-500 text-sm" placeholder="Specific Date">
+                </div>
+
+                <button onclick="resetTimeFilters()" class="text-xs text-blue-600 hover:text-blue-800 underline ml-auto">Reset Time</button>
+            </div>
+
+            <!-- Attribute Filters -->
+            <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                <div class="flex items-center gap-4 w-full md:w-auto flex-wrap">
+                    <div class="relative w-full md:w-32"><select id="filterChannel" onchange="renderDashboard()" class="w-full appearance-none bg-slate-50 border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-blue-500 text-sm"><option value="All">Channel: All</option><option value="Store">Store</option><option value="Online">Online</option><option value="B2B">B2B</option></select><div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-store text-xs"></i></div></div>
+                    <div class="relative w-full md:w-40"><select id="filterLocation" onchange="renderDashboard()" class="w-full appearance-none bg-slate-50 border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-blue-500 text-sm"><option value="All">Location: All</option><option value="Alexandria Branch">Alexandria Branch</option><option value="Arabella Plaza Branch">Arabella Plaza Branch</option><option value="Asyut Branch">Asyut Branch</option><option value="El Haram Branch">El Haram Branch</option><option value="El Obour Branch">El Obour Branch</option><option value="Shobra Branch">Shobra Branch</option><option value="Triumph Branch">Triumph Branch</option></select><div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-map-marker-alt text-xs"></i></div></div>
+                    <div class="relative w-full md:w-32"><select id="filterBrand" onchange="renderDashboard()" class="w-full appearance-none bg-slate-50 border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-blue-500 text-sm"><option value="All">Brand: All</option><option value="Samsung">Samsung</option><option value="Apple">Apple</option><option value="Xiaomi">Xiaomi</option><option value="OPPO">OPPO</option><option value="Realme">Realme</option><option value="Infinix">Infinix</option><option value="Honor">Honor</option><option value="Nokia">Nokia</option><option value="Huawei">Huawei</option><option value="Vivo">Vivo</option><option value="TCL">TCL</option><option value="Anker">Anker</option><option value="Oraimo">Oraimo</option><option value="Panasonic">Panasonic</option><option value="Alcatel">Alcatel</option><option value="Choetech">Choetech</option><option value="Lenovo">Lenovo</option><option value="Other">Other</option></select><div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-tag text-xs"></i></div></div>
+                    <div class="relative w-full md:w-36"><select id="filterCategory" onchange="updateFilterSubCats(); renderDashboard()" class="w-full appearance-none bg-slate-50 border border-slate-300 text-slate-700 py-2 px-3 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-blue-500 text-sm"><option value="All">Cat: All</option><option value="Mobiles &amp; Tablets">Mobiles &amp; Tablets</option><option value="Accessories">Accessories</option><option value="Smart Home">Smart Home</option><option value="Small Appliances">Small Appliances</option><option value="Computing">Computing</option></select><div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-700"><i class="fas fa-filter text-xs"></i></div></div>
+                </div>
+                <div class="text-xs text-slate-500 bg-slate-100 px-3 py-1 rounded-full whitespace-nowrap mt-2 md:mt-0">
+                    <i class="fas fa-ruler-combined mr-1"></i> Area: <span id="display-sqft">3500</span> sq.ft
+                </div>
+            </div>
+            
+            <!-- SKU Search -->
+            <div class="w-full relative">
+                <input type="text" id="filterSku" onkeyup="renderDashboard()" placeholder="Search by SKU Code or Product Title..." class="w-full border border-slate-300 rounded px-4 py-2 text-sm focus:outline-none focus:border-blue-500 pl-10">
+                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center px-3 text-slate-400"><i class="fas fa-search"></i></div>
+            </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <div id="kpi-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-4 mb-6">
+            <!-- Sales & Target -->
+            <div id="card-sales" class="card p-5 border-l-4 border-blue-500 flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-start mb-2">
+                        <p class="metric-label">Total Sales</p>
+                        <span class="text-blue-500 bg-blue-50 p-1.5 rounded"><i class="fas fa-wallet"></i></span>
+                    </div>
+                    <p class="metric-value" id="kpi-sales">EGP 347,685</p>
+                </div>
+                <div class="mt-3">
+                    <div class="flex justify-between text-[10px] text-slate-500 mb-1">
+                        <span>Progress</span>
+                        <span id="target-text">34.8% of Target</span>
+                    </div>
+                    <div class="w-full bg-slate-100 rounded-full h-1.5">
+                        <div id="sales-progress" class="bg-blue-500 h-1.5 rounded-full" style="width: 34.7685%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cost (Product Cost) -->
+            <div id="card-cost" class="card p-5 border-l-4 border-red-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Total Product Cost</p>
+                    <span class="text-red-500 bg-red-50 p-1.5 rounded"><i class="fas fa-money-bill-wave"></i></span>
+                </div>
+                <p class="metric-value" id="kpi-cogs">EGP 281,000</p>
+                <div class="flex justify-between items-end mt-2">
+                    <p class="text-xs text-slate-400">COGS (No Display)</p>
+                </div>
+            </div>
+            
+            <!-- Avg Cost per SKU -->
+            <div id="card-avg-cost" class="card p-5 border-l-4 border-pink-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Avg Unit Cost</p>
+                    <span class="text-pink-500 bg-pink-50 p-1.5 rounded"><i class="fas fa-tag"></i></span>
+                </div>
+                <p class="metric-value" id="kpi-avg-cost">EGP 2,443</p>
+                <div class="flex justify-between items-end mt-2">
+                    <p class="text-xs text-slate-400">Total Units: <span id="kpi-qty" class="font-bold text-slate-700">115 Units</span></p>
+                </div>
+            </div>
+
+            <!-- ROI -->
+            <div id="card-roi" class="card p-5 border-l-4 border-indigo-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Display ROI %</p>
+                    <span class="text-indigo-500 bg-indigo-50 p-1.5 rounded"><i class="fas fa-percentage"></i></span>
+                </div>
+                <p class="metric-value" id="kpi-roi">13273%</p>
+                <div class="flex justify-between items-end mt-2">
+                    <p class="text-xs text-slate-400">Cost: <span id="kpi-display-cost-small" class="font-semibold text-slate-600">EGP 2,600</span></p>
+                </div>
+            </div>
+
+            <!-- Margin -->
+            <div id="card-margin" class="card p-5 border-l-4 border-emerald-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Gross Margin</p>
+                    <span class="text-emerald-500 bg-emerald-50 p-1.5 rounded"><i class="fas fa-chart-line"></i></span>
+                </div>
+                <p class="metric-value" id="kpi-profit">EGP 66,685</p>
+                <div class="flex justify-between items-end mt-2">
+                    <p class="text-xs text-slate-400">Margin %</p>
+                    <p class="text-xs font-bold text-emerald-600" id="kpi-margin">19.2%</p>
+                </div>
+            </div>
+
+            <!-- Sales per Sq Ft -->
+            <div id="card-sqft" class="card p-5 border-l-4 border-purple-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Sales / Sq.Ft</p>
+                    <span class="text-purple-500 bg-purple-50 p-1.5 rounded"><i class="fas fa-ruler-combined"></i></span>
+                </div>
+                <p class="metric-value" id="kpi-sqft">EGP 68.20</p>
+                <div class="flex justify-between items-end mt-2">
+                    <p class="text-xs text-slate-400">Store Efficiency</p>
+                </div>
+            </div>
+
+            <!-- Inventory -->
+            <div id="card-stock" class="card p-5 border-l-4 border-orange-500">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="metric-label">Inventory Health</p>
+                    <span class="text-orange-500"><i class="fas fa-boxes"></i></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <div>
+                        <p class="metric-value text-xl" id="kpi-stock">EGP 745,000</p>
+                        <p class="text-[10px] text-slate-400 mt-1">Total Stock Value</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-xs font-bold text-red-500" id="kpi-dead-stock">7.4% Dead (&gt;90d)</p>
+                        <p class="text-[10px] text-slate-500" id="kpi-coverage">11.4 Weeks Cover</p>
+                        <p class="text-[10px] text-blue-500" id="kpi-sellthrough">27.4% Sell-Thru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Inventory Analysis Section -->
+        <div id="section-inventory" class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+            <!-- Aging Stock -->
+            <div class="card p-4">
+                <h3 class="font-bold text-slate-700 text-sm mb-4">Aging Stock Analysis</h3>
+                <div class="h-64 relative w-full">
+                    <canvas id="agingStockChart" width="320" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 320.7px;"></canvas>
+                </div>
+            </div>
+            <!-- Margin by Brand -->
+            <div class="card p-4">
+                <h3 class="font-bold text-slate-700 text-sm mb-4">Gross Margin by Brand</h3>
+                <div class="h-64 relative w-full">
+                    <canvas id="marginByBrandChart" width="320" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 320.7px;"></canvas>
+                </div>
+            </div>
+             <!-- Margin by Channel -->
+             <div class="card p-4">
+                <h3 class="font-bold text-slate-700 text-sm mb-4">Gross Margin by Channel</h3>
+                <div class="h-64 relative w-full">
+                    <canvas id="marginByChannelChart" width="320" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 320.7px;"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Charts Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+            <div id="chart-trend" class="card p-4">
+                <h3 class="font-bold text-slate-700 text-sm mb-4">Sales vs Traffic Trend</h3>
+                <div class="h-64 relative w-full">
+                    <canvas id="trendChart" width="510" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 510px;"></canvas>
+                </div>
+            </div>
+            <div id="chart-roi" class="card p-4">
+                <h3 class="font-bold text-slate-700 text-sm mb-4">Brand ROI Analysis (Store Displays)</h3>
+                <div class="h-64 relative w-full">
+                    <canvas id="brandRoiChart" width="510" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 510px;"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Lists -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+            <!-- Top Revenue -->
+            <div id="chart-top-skus" class="card p-4 lg:col-span-1">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-slate-700 text-sm">Top 10 Revenue Drivers</h3>
+                    <span class="text-xs text-emerald-600 font-semibold bg-emerald-50 px-2 py-1 rounded">Highest Sales</span>
+                </div>
+                <div class="overflow-x-auto h-64">
+                    <table class="w-full text-xs">
+                        <tbody id="top-sku-body"><tr class="border-b"><td class="py-1 w-6">1</td><td class="truncate max-w-[120px]" title="OPPO A6 Pro 8GB 256GB - Rosewood Red">OPPO A6 Pro 8GB 256GB - Rosewood Red</td><td class="text-right font-bold">138,990</td></tr><tr class="border-b"><td class="py-1 w-6">2</td><td class="truncate max-w-[120px]" title="Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White">Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White</td><td class="text-right font-bold">91,960</td></tr><tr class="border-b"><td class="py-1 w-6">3</td><td class="truncate max-w-[120px]" title="Lenovo Legion R27s-27 Inch HDMI Gaming Monitor">Lenovo Legion R27s-27 Inch HDMI Gaming Monitor</td><td class="text-right font-bold">73,990</td></tr><tr class="border-b"><td class="py-1 w-6">4</td><td class="truncate max-w-[120px]" title="Xiaomi Redmi 15C 8GB 256GB - Midnight Black">Xiaomi Redmi 15C 8GB 256GB - Midnight Black</td><td class="text-right font-bold">34,995</td></tr><tr class="border-b"><td class="py-1 w-6">5</td><td class="truncate max-w-[120px]" title="Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black">Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black</td><td class="text-right font-bold">7,750</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Top Margin Killers -->
+            <div id="chart-margin-killers" class="card p-4 lg:col-span-1">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-slate-700 text-sm">Top 10 Margin Killers</h3>
+                    <span class="text-xs text-red-600 font-semibold bg-red-50 px-2 py-1 rounded">Lowest Margin %</span>
+                </div>
+                <div class="overflow-x-auto h-64">
+                    <table class="w-full text-xs">
+                        <tbody id="margin-killer-body"><tr class="border-b"><td class="py-1 w-6 text-red-500">1</td><td class="truncate max-w-[120px]" title="Lenovo Legion R27s-27 Inch HDMI Gaming Monitor">Lenovo Legion R27s-27 Inch HDMI Gaming Monitor</td><td class="text-right font-bold text-red-600">8.1%</td></tr><tr class="border-b"><td class="py-1 w-6 text-red-500">2</td><td class="truncate max-w-[120px]" title="Xiaomi Redmi 15C 8GB 256GB - Midnight Black">Xiaomi Redmi 15C 8GB 256GB - Midnight Black</td><td class="text-right font-bold text-red-600">20.0%</td></tr><tr class="border-b"><td class="py-1 w-6 text-red-500">3</td><td class="truncate max-w-[120px]" title="OPPO A6 Pro 8GB 256GB - Rosewood Red">OPPO A6 Pro 8GB 256GB - Rosewood Red</td><td class="text-right font-bold text-red-600">20.9%</td></tr><tr class="border-b"><td class="py-1 w-6 text-red-500">4</td><td class="truncate max-w-[120px]" title="Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White">Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White</td><td class="text-right font-bold text-red-600">23.9%</td></tr><tr class="border-b"><td class="py-1 w-6 text-red-500">5</td><td class="truncate max-w-[120px]" title="Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black">Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black</td><td class="text-right font-bold text-red-600">35.5%</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Category Mix -->
+            <div id="chart-cat-mix" class="card p-4 lg:col-span-1">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-slate-700 text-sm">Cost per Category (Share)</h3>
+                </div>
+                <div class="h-64 relative w-full flex justify-center">
+                    <canvas id="catChart" width="320" height="256" style="display: block; box-sizing: border-box; height: 256px; width: 320.7px;"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Table -->
+        <div class="card overflow-hidden">
+            <div class="px-6 py-4 border-b border-slate-100 flex flex-col sm:flex-row justify-between items-center gap-2">
+                <h3 class="font-bold text-slate-700">Detailed Data Records</h3>
+                <button onclick="clearData()" class="text-xs text-red-500 hover:text-red-700 font-medium">Clear Database</button>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200">
+                    <thead id="table-head"><tr><th>Date</th><th>Loc</th><th>Brand</th><th>Code</th><th>Product</th><th>Disp</th><th class="text-right">Sales</th><th class="text-right">Cost</th><th class="text-right">ROI%</th><th>Rep</th><th class="text-right">Margin</th><th>Age</th><th>Act</th></tr></thead>
+                    <tbody class="bg-white divide-y divide-slate-100" id="table-body"><tr class="border-b hover:bg-slate-50 text-sm"><td>2024-01-03</td><td>B2B</td><td>Lenovo</td><td class="text-xs font-mono text-slate-500">LEN-R27S</td><td title="Lenovo Legion R27s-27 Inch HDMI Gaming Monitor" class="max-w-[150px] truncate block">Lenovo Legion R27s-27 Inch HDMI Gaming Monitor</td><td>None</td><td class="text-right font-bold">73,990</td><td class="text-right text-xs text-red-500">68,000</td><td class="text-right text-xs text-indigo-600">0%</td><td class="text-xs">Mahmoud S.</td><td class="text-right text-xs text-emerald-600 font-bold">5,990</td><td class="text-center text-xs">10d</td><td class="text-center"><button onclick="deleteRow(5)" class="text-red-500"><i class="fas fa-trash"></i></button></td></tr><tr class="border-b hover:bg-slate-50 text-sm"><td>2024-01-02</td><td>Shobra Branch</td><td>Choetech</td><td class="text-xs font-mono text-slate-500">CHO-CBL-1.2</td><td title="Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black" class="max-w-[150px] truncate block">Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black</td><td>Gondola</td><td class="text-right font-bold">7,750</td><td class="text-right text-xs text-red-500">5,000</td><td class="text-right text-xs text-indigo-600">7650%</td><td class="text-xs">Ahmed Ali</td><td class="text-right text-xs text-emerald-600 font-bold">2,750</td><td class="text-center text-xs">120d</td><td class="text-center"><button onclick="deleteRow(4)" class="text-red-500"><i class="fas fa-trash"></i></button></td></tr><tr class="border-b hover:bg-slate-50 text-sm"><td>2024-01-02</td><td>Online</td><td>Xiaomi</td><td class="text-xs font-mono text-slate-500">XIA-15C-BLK</td><td title="Xiaomi Redmi 15C 8GB 256GB - Midnight Black" class="max-w-[150px] truncate block">Xiaomi Redmi 15C 8GB 256GB - Midnight Black</td><td>None</td><td class="text-right font-bold">34,995</td><td class="text-right text-xs text-red-500">28,000</td><td class="text-right text-xs text-indigo-600">0%</td><td class="text-xs">Web Admin</td><td class="text-right text-xs text-emerald-600 font-bold">6,995</td><td class="text-center text-xs">95d</td><td class="text-center"><button onclick="deleteRow(3)" class="text-red-500"><i class="fas fa-trash"></i></button></td></tr><tr class="border-b hover:bg-slate-50 text-sm"><td>2024-01-01</td><td>El Obour Branch</td><td>Anker</td><td class="text-xs font-mono text-slate-500">ANK-622-WHT</td><td title="Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White" class="max-w-[150px] truncate block">Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White</td><td>Wall Unit</td><td class="text-right font-bold">91,960</td><td class="text-right text-xs text-red-500">70,000</td><td class="text-right text-xs text-indigo-600">18292%</td><td class="text-xs">Sara M.</td><td class="text-right text-xs text-emerald-600 font-bold">21,960</td><td class="text-center text-xs">45d</td><td class="text-center"><button onclick="deleteRow(2)" class="text-red-500"><i class="fas fa-trash"></i></button></td></tr><tr class="border-b hover:bg-slate-50 text-sm"><td>2024-01-01</td><td>Shobra Branch</td><td>OPPO</td><td class="text-xs font-mono text-slate-500">OPP-A6-RED</td><td title="OPPO A6 Pro 8GB 256GB - Rosewood Red" class="max-w-[150px] truncate block">OPPO A6 Pro 8GB 256GB - Rosewood Red</td><td>Podium</td><td class="text-right font-bold">138,990</td><td class="text-right text-xs text-red-500">110,000</td><td class="text-right text-xs text-indigo-600">6850%</td><td class="text-xs">Ahmed Ali</td><td class="text-right text-xs text-emerald-600 font-bold">28,990</td><td class="text-center text-xs">15d</td><td class="text-center"><button onclick="deleteRow(1)" class="text-red-500"><i class="fas fa-trash"></i></button></td></tr></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customize View Modal -->
+    <div id="customize-modal" class="fixed inset-0 hidden modal-overlay z-[60] flex items-center justify-center">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md mx-4 overflow-hidden animate-fade-in-down h-[80vh] flex flex-col">
+            <div class="bg-slate-800 text-white px-6 py-4 flex justify-between items-center shrink-0">
+                <h3 class="font-bold text-lg">Customize Dashboard</h3>
+                <button onclick="closeModal('customize-modal')" class="text-slate-300 hover:text-white"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="p-6 overflow-y-auto">
+                
+                <div class="mb-6">
+                    <h4 class="text-sm font-bold text-slate-700 mb-3 border-b pb-1">Business Goals</h4>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 mb-1">Monthly Sales Target (EGP):</label>
+                        <input type="number" id="settingSalesTarget" value="1000000" onchange="updateSettings()" class="w-full border rounded px-3 py-2 text-sm focus:border-blue-500 outline-none">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-sm font-bold text-slate-700 mb-3 border-b pb-1">KPI Metrics Visibility</h4>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-sales')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Total Sales</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-cost')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Product Cost</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-avg-cost')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Avg Cost/SKU</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-roi')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Display ROI</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-margin')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Gross Margin</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-sqft')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Sales / Sq.Ft</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" checked="" onchange="toggleElement('card-stock')" class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm text-slate-600">Stock Value</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-sm font-bold text-slate-700 mb-3 border-b pb-1">Sections Visibility</h4>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" checked="" onchange="toggleElement('section-inventory')" class="form-checkbox h-4 w-4 text-blue-600 rounded"><span class="ml-2 text-sm text-slate-600">Inventory Health Charts</span></label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" checked="" onchange="toggleElement('chart-margin-killers')" class="form-checkbox h-4 w-4 text-blue-600 rounded"><span class="ml-2 text-sm text-slate-600">Margin Killers</span></label>
+                        <label class="flex items-center cursor-pointer"><input type="checkbox" checked="" onchange="toggleElement('chart-top-skus')" class="form-checkbox h-4 w-4 text-blue-600 rounded"><span class="ml-2 text-sm text-slate-600">Revenue Drivers</span></label>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-50 px-6 py-3 flex justify-end shrink-0">
+                <button onclick="closeModal('customize-modal')" class="bg-slate-700 text-white px-4 py-2 rounded text-sm hover:bg-slate-800">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Entry Modal -->
+    <div id="entry-modal" class="fixed inset-0 hidden modal-overlay z-50 flex items-center justify-center">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-lg mx-4 overflow-hidden animate-fade-in-down">
+            <div class="bg-slate-800 text-white px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+                <h3 class="font-bold text-slate-800">Add New Record</h3>
+                <button onclick="closeModal('entry-modal')" class="text-slate-400 hover:text-slate-600"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="entryForm" class="p-6 space-y-4 max-h-[80vh] overflow-y-auto">
+                <div class="grid grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Date</label><input type="date" id="inDate" class="w-full border rounded px-3 py-2 text-sm" required=""></div>
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Channel</label><select id="inChannel" onchange="toggleDisplayFields()" class="w-full border rounded px-3 py-2 text-sm"><option value="Store">Store</option><option value="Online">Online</option><option value="B2B">B2B</option></select></div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                     <div><label class="block text-xs font-bold text-slate-500 mb-1">Showroom / Location</label><select id="inLocation" class="w-full border rounded px-3 py-2 text-sm"><option value="">Select Location</option><option value="Alexandria Branch">Alexandria Branch</option><option value="Arabella Plaza Branch">Arabella Plaza Branch</option><option value="Asyut Branch">Asyut Branch</option><option value="El Haram Branch">El Haram Branch</option><option value="El Obour Branch">El Obour Branch</option><option value="Shobra Branch">Shobra Branch</option><option value="Triumph Branch">Triumph Branch</option></select></div>
+                     <div><label class="block text-xs font-bold text-slate-500 mb-1">Sales Rep Name</label><input type="text" id="inSalesRep" class="w-full border rounded px-3 py-2 text-sm"></div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                     <div><label class="block text-xs font-bold text-slate-500 mb-1">Brand</label><select id="inBrand" class="w-full border rounded px-3 py-2 text-sm"><option value="Other">Select Brand</option><option value="Samsung">Samsung</option><option value="Apple">Apple</option><option value="Xiaomi">Xiaomi</option><option value="OPPO">OPPO</option><option value="Realme">Realme</option><option value="Infinix">Infinix</option><option value="Honor">Honor</option><option value="Nokia">Nokia</option><option value="Huawei">Huawei</option><option value="Vivo">Vivo</option><option value="TCL">TCL</option><option value="Anker">Anker</option><option value="Oraimo">Oraimo</option><option value="Panasonic">Panasonic</option><option value="Alcatel">Alcatel</option><option value="Choetech">Choetech</option><option value="Lenovo">Lenovo</option><option value="Other">Other</option></select></div>
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Category</label><select id="inCat" onchange="updateModalSubCats()" class="w-full border rounded px-3 py-2 text-sm"><option value="">Select Category</option><option value="Mobiles &amp; Tablets">Mobiles &amp; Tablets</option><option value="Accessories">Accessories</option><option value="Smart Home">Smart Home</option><option value="Small Appliances">Small Appliances</option><option value="Computing">Computing</option></select></div>
+                </div>
+                 <div><label class="block text-xs font-bold text-slate-500 mb-1">Sub-Category</label><select id="inSub" class="w-full border rounded px-3 py-2 text-sm"><option value="">Select Sub-Cat</option></select></div>
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">SKU Code</label><input type="text" id="inSkuCode" placeholder="e.g. OPP-A6-RED" class="w-full border rounded px-3 py-2 text-sm"></div>
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Product Title</label><input type="text" id="inProductTitle" placeholder="e.g. OPPO A6 Pro..." class="w-full border rounded px-3 py-2 text-sm"></div>
+                </div>
+                <hr class="border-slate-100">
+                <div id="display-section" class="bg-indigo-50 p-3 rounded border border-indigo-100">
+                    <p class="text-xs text-indigo-700 mb-2 font-semibold">Store Display</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div><label class="block text-xs font-bold text-slate-500 mb-1">Type</label><select id="inDisplayType" class="w-full border rounded px-3 py-2 text-sm"><option value="None">None</option><option value="Podium">Podium</option><option value="Wall Unit">Wall Unit</option><option value="Gondola">Gondola</option></select></div>
+                        <div><label class="block text-xs font-bold text-slate-500 mb-1">Cost (EGP)</label><input type="number" id="inDisplayCost" value="0" class="w-full border rounded px-3 py-2 text-sm"></div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Qty Sold</label><input type="number" id="inQty" class="w-full border rounded px-3 py-2 text-sm" required="" min="0"></div>
+                    <div><label class="block text-xs font-bold text-purple-600 mb-1">Promo Price</label><input type="number" id="inPromoPrice" class="w-full border rounded px-3 py-2 text-sm"></div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-blue-600 mb-1">Total Sales (EGP)</label><input type="number" id="inSales" class="w-full border rounded px-3 py-2 text-sm" required="" min="0"></div>
+                    <div><label class="block text-xs font-bold text-slate-500 mb-1">Total Cost (EGP)</label><input type="number" id="inCogs" class="w-full border rounded px-3 py-2 text-sm" required="" min="0"></div>
+                </div>
+                <div class="bg-orange-50 p-3 rounded border border-orange-100">
+                    <p class="text-xs text-orange-600 mb-2 font-semibold">Inventory</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div><label class="block text-xs font-bold text-slate-500 mb-1">Stock Value</label><input type="number" id="inStock" class="w-full border rounded px-3 py-2 text-sm"></div>
+                        <div><label class="block text-xs font-bold text-slate-500 mb-1">Stock Age (Days)</label><input type="number" id="inStockAge" value="0" placeholder="e.g 45" class="w-full border rounded px-3 py-2 text-sm"></div>
+                    </div>
+                </div>
+                <div class="pt-4 flex justify-end gap-2">
+                    <button type="button" onclick="closeModal('entry-modal')" class="px-4 py-2 text-slate-600 hover:bg-slate-100 rounded text-sm font-medium">Cancel</button>
+                    <button type="submit" class="px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 text-sm font-medium shadow-sm">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div id="share-modal" class="fixed inset-0 hidden modal-overlay z-50 flex items-center justify-center">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-sm mx-4 p-6 text-center">
+             <h3 class="font-bold text-lg mb-4">Share Dashboard</h3>
+             <button onclick="copyToClipboard()" class="w-full bg-slate-100 p-3 rounded text-slate-700 font-bold mb-2">Copy Summary to Clipboard</button>
+             <button onclick="closeModal('share-modal')" class="text-slate-400">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const STORE_SQ_FT = 3500;
+        const CORPORATE_URL = "https://etisalstore.com";
+        let appSettings = { salesTarget: 1000000, showLocation: true, showDisplay: true, showCost: true, showROI: true, showSalesRep: true, minMargin: 10, minROI: 0 };
+        
+        const brandList = ["Samsung", "Apple", "Xiaomi", "OPPO", "Realme", "Infinix", "Honor", "Nokia", "Huawei", "Vivo", "TCL", "Anker", "Oraimo", "Panasonic", "Alcatel", "Choetech", "Lenovo", "Other"];
+        const categoryData = { "Mobiles & Tablets": ["Smartphones"], "Accessories": ["Power Banks", "Cables"], "Smart Home": ["Cameras"], "Small Appliances": ["Kitchen"], "Computing": ["Laptops"] };
+        const showroomData = [ { name: "El Obour Branch" }, { name: "Shobra Branch" }, { name: "El Haram Branch" }, { name: "Arabella Plaza Branch" }, { name: "Alexandria Branch" }, { name: "Asyut Branch" }, { name: "Triumph Branch" } ];
+
+        let rawData = [
+            { id: 1, date: '2024-01-01', channel: 'Store', location: 'Shobra Branch', brand: 'OPPO', cat: 'Mobiles & Tablets', sub: 'Smartphones', sku_code: 'OPP-A6-RED', product_title: 'OPPO A6 Pro 8GB 256GB - Rosewood Red', promo_price: 13899, qty: 10, sales: 138990, cogs: 110000, visitors: 450, stock: 500000, stock_age_days: 15, display_type: 'Podium', display_cost: 2000, sales_rep: 'Ahmed Ali' },
+            { id: 2, date: '2024-01-01', channel: 'Store', location: 'El Obour Branch', brand: 'Anker', cat: 'Accessories', sub: 'Power Banks', sku_code: 'ANK-622-WHT', product_title: 'Anker Power Bank 622 Magnetic Battery MagGo 5,000mAh - White', promo_price: 2299, qty: 40, sales: 91960, cogs: 70000, visitors: 0, stock: 40000, stock_age_days: 45, display_type: 'Wall Unit', display_cost: 500, sales_rep: 'Sara M.' },
+            { id: 3, date: '2024-01-02', channel: 'Online', location: '', brand: 'Xiaomi', cat: 'Mobiles & Tablets', sub: 'Smartphones', sku_code: 'XIA-15C-BLK', product_title: 'Xiaomi Redmi 15C 8GB 256GB - Midnight Black', promo_price: 6999, qty: 5, sales: 34995, cogs: 28000, visitors: 1200, stock: 30000, stock_age_days: 95, display_type: 'None', display_cost: 0, sales_rep: 'Web Admin' },
+            { id: 4, date: '2024-01-02', channel: 'Store', location: 'Shobra Branch', brand: 'Choetech', cat: 'Accessories', sub: 'Cables', sku_code: 'CHO-CBL-1.2', product_title: 'Choetech Type-C to Type-C PD60W Fast Charge 1.2m Black', promo_price: 155, qty: 50, sales: 7750, cogs: 5000, visitors: 300, stock: 25000, stock_age_days: 120, display_type: 'Gondola', display_cost: 100, sales_rep: 'Ahmed Ali' },
+            { id: 5, date: '2024-01-03', channel: 'B2B', location: '', brand: 'Lenovo', cat: 'Computing', sub: 'Monitors', sku_code: 'LEN-R27S', product_title: 'Lenovo Legion R27s-27 Inch HDMI Gaming Monitor', promo_price: 7399, qty: 10, sales: 73990, cogs: 68000, visitors: 0, stock: 150000, stock_age_days: 10, display_type: 'None', display_cost: 0, sales_rep: 'Mahmoud S.' },
+        ];
+
+        let trendChart, catChart, brandRoiChart, agingStockChart, marginByBrandChart, marginByChannelChart;
+
+        function initApp() { populateBrands(); populateFilterCats(); populateModalCats(); populateLocations(); populateYears(); renderDashboard(); }
+        function populateBrands() { const s = document.getElementById('filterBrand'), m = document.getElementById('inBrand'), opt = brandList.map(b => `<option value="${b}">${b}</option>`).join(''); if(s) s.innerHTML+=opt; if(m) m.innerHTML+=opt; }
+        function populateFilterCats() { const s = document.getElementById('filterCategory'); Object.keys(categoryData).forEach(c => s.innerHTML += `<option value="${c}">${c}</option>`); }
+        function populateModalCats() { const s = document.getElementById('inCat'); Object.keys(categoryData).forEach(c => s.innerHTML += `<option value="${c}">${c}</option>`); }
+        function populateLocations() { const s = document.getElementById('filterLocation'), m = document.getElementById('inLocation'), opt = showroomData.sort((a,b)=>a.name.localeCompare(b.name)).map(x => `<option value="${x.name}">${x.name}</option>`).join(''); if(s) s.innerHTML+=opt; if(m) m.innerHTML+=opt; }
+        
+        // NEW: Populate Years based on data
+        function populateYears() {
+            const s = document.getElementById('filterYear');
+            if (!s) return;
+            // Extract years from data
+            const years = [...new Set(rawData.map(d => d.date.substring(0,4)))].sort().reverse();
+            s.innerHTML = '<option value="All">Year: All</option>';
+            years.forEach(y => s.innerHTML += `<option value="${y}">${y}</option>`);
+        }
+
+        function updateModalSubCats() { const c = document.getElementById('inCat').value, s = document.getElementById('inSub'); s.innerHTML='<option value="">Select Sub</option>'; if(c && categoryData[c]) categoryData[c].forEach(x => s.innerHTML += `<option value="${x}">${x}</option>`); }
+        function updateFilterSubCats() { const c = document.getElementById('filterCategory').value, s = document.getElementById('filterSub'); s.innerHTML='<option value="All">All</option>'; if(c!='All' && categoryData[c]) categoryData[c].forEach(x => s.innerHTML += `<option value="${x}">${x}</option>`); }
+        function toggleDisplayFields() { const c = document.getElementById('inChannel').value, d = document.getElementById('display-section'); d.classList.toggle('hidden', c !== 'Store'); }
+        function toggleElement(id) { document.getElementById(id).classList.toggle('hidden'); }
+        function toggleSetting(key) { appSettings[key] = !appSettings[key]; renderDashboard(); }
+        function updateSettings() { appSettings.minMargin = parseFloat(document.getElementById('settingMinMargin').value)||0; appSettings.minROI = parseFloat(document.getElementById('settingMinROI').value)||0; appSettings.salesTarget = parseFloat(document.getElementById('settingSalesTarget').value)||1000000; renderDashboard(); }
+        
+        function resetTimeFilters() {
+            document.getElementById('filterYear').value = 'All';
+            document.getElementById('filterMonth').value = 'All';
+            document.getElementById('filterDate').value = '';
+            renderDashboard();
+        }
+
+        function openModal(id) { if(id==='entry-modal') { document.getElementById('inDate').valueAsDate=new Date(); populateModalCats(); } document.getElementById(id).classList.remove('hidden'); }
+        function closeModal(id) { if(id==='entry-modal') document.getElementById('entryForm').reset(); document.getElementById(id).classList.add('hidden'); }
+        function triggerImport() { document.getElementById('csvInput').click(); }
+        function copyToClipboard() { navigator.clipboard.writeText("Sales Summary..."); document.getElementById('toast').className="show"; setTimeout(()=>document.getElementById('toast').className="", 3000); closeModal('share-modal'); }
+        function downloadDashboard() { const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'etisal_dashboard_app.html'; a.click(); }
+        
+        document.getElementById('entryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            rawData.push({
+                id: Date.now(),
+                date: document.getElementById('inDate').value,
+                channel: document.getElementById('inChannel').value,
+                location: document.getElementById('inLocation').value,
+                brand: document.getElementById('inBrand').value,
+                cat: document.getElementById('inCat').value,
+                sub: document.getElementById('inSub').value,
+                sku_code: document.getElementById('inSkuCode').value, // NEW
+                product_title: document.getElementById('inProductTitle').value, // NEW
+                display_type: document.getElementById('inDisplayType').value,
+                display_cost: parseFloat(document.getElementById('inDisplayCost').value)||0,
+                promo_price: parseFloat(document.getElementById('inPromoPrice').value)||0,
+                qty: parseFloat(document.getElementById('inQty').value)||0,
+                sales: parseFloat(document.getElementById('inSales').value)||0,
+                cogs: parseFloat(document.getElementById('inCogs').value)||0,
+                visitors: parseFloat(document.getElementById('inVisitors').value)||0,
+                stock: parseFloat(document.getElementById('inStock').value)||0,
+                stock_age_days: parseFloat(document.getElementById('inStockAge').value)||0,
+                sales_rep: document.getElementById('inSalesRep').value
+            });
+            renderDashboard(); closeModal('entry-modal');
+        });
+
+        function importCSV(input) {
+            const file = input.files[0]; if(!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const lines = e.target.result.split('\n');
+                for(let i=1; i<lines.length; i++) {
+                    const c = lines[i].trim().split(',');
+                    if(c.length < 10) continue;
+                    rawData.push({
+                        id: Date.now()+Math.random(), date: c[0], channel: c[1], location: c[2], cat: c[3], sub: c[4], brand: c[5], 
+                        sku_code: c[6], product_title: c[7], // UPDATED MAPPING
+                        promo_price: parseFloat(c[8])||0, qty: parseFloat(c[9])||0, sales: parseFloat(c[10])||0, cogs: parseFloat(c[11])||0, visitors: parseFloat(c[12])||0, stock: parseFloat(c[13])||0, stock_age_days: parseFloat(c[14])||0, display_type: c[15], display_cost: parseFloat(c[16])||0, sales_rep: c[17]
+                    });
+                }
+                populateYears(); // Re-populate years after import
+                renderDashboard(); input.value='';
+            };
+            reader.readAsText(file);
+        }
+
+        function exportData() {
+            // UPDATED HEADERS
+            const h = ['Date','Channel','Location','Category','Sub','Brand','SKU Code','Product Title','Promo','Qty','Sales','Cost','Visitors','Stock','Stock Age','Disp Type','Disp Cost','Rep'];
+            const r = rawData.map(d => [d.date,d.channel,d.location||'',d.cat,d.sub,d.brand, d.sku_code||'', d.product_title||'', d.promo_price,d.qty,d.sales,d.cogs,d.visitors,d.stock,d.stock_age_days||0,d.display_type,d.display_cost,d.sales_rep].join(','));
+            const blob = new Blob([[h.join(',')].concat(r).join('\n')], { type: 'text/csv' });
+            const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'etisal_data.csv'; a.click();
+        }
+
+        function deleteRow(id) { if(confirm('Delete?')) { rawData=rawData.filter(r=>r.id!==id); renderDashboard(); } }
+        function clearData() { if(confirm('Clear all?')) { rawData=[]; renderDashboard(); } }
+
+        function renderDashboard() {
+            const getVal = (id) => document.getElementById(id) ? document.getElementById(id).value : 'All';
+            const fCat=getVal('filterCategory'), fSub=getVal('filterSub'), fCh=getVal('filterChannel'), fBr=getVal('filterBrand'), fLoc=getVal('filterLocation'), fSku=document.getElementById('filterSku') ? document.getElementById('filterSku').value.toLowerCase() : '';
+            
+            // Time Filters
+            const fYear = getVal('filterYear');
+            const fMonth = getVal('filterMonth');
+            const fDate = document.getElementById('filterDate') ? document.getElementById('filterDate').value : '';
+
+            const data = rawData.filter(d => {
+                const matchCat = (fCat==='All'||d.cat===fCat);
+                const matchSub = (fSub==='All'||d.sub===fSub);
+                const matchChannel = (fCh==='All'||d.channel===fCh);
+                const matchBrand = (fBr==='All'||d.brand===fBr);
+                const matchLocation = (fLoc==='All'||d.location===fLoc);
+                const matchSku = (d.sku_code||'').toLowerCase().includes(fSku) || (d.product_title||'').toLowerCase().includes(fSku);
+                
+                // Time Logic
+                let matchTime = true;
+                if (fDate) {
+                    matchTime = d.date === fDate; // Specific date overrides others
+                } else {
+                    const dDate = new Date(d.date);
+                    const matchY = fYear === 'All' || dDate.getFullYear().toString() === fYear;
+                    const matchM = fMonth === 'All' || (dDate.getMonth() + 1).toString() === fMonth;
+                    matchTime = matchY && matchM;
+                }
+
+                return matchCat && matchSub && matchChannel && matchBrand && matchLocation && matchSku && matchTime;
+            });
+            
+            let totSales=0, totQty=0, totCost=0, totStock=0, totDisp=0, deadStockVal=0;
+            const aging = { '0-30':0, '31-60':0, '60-90':0, '+90':0 };
+            let storeSales = 0; 
+
+            data.forEach(r => {
+                totSales+=r.sales; totQty+=r.qty; totCost+=r.cogs; totStock+=r.stock; totDisp+=(r.display_cost||0);
+                
+                if (r.channel === 'Store') {
+                    storeSales += r.sales;
+                }
+
+                const age = r.stock_age_days || 0;
+                if(age<=30) aging['0-30']+=r.stock;
+                else if(age<=60) aging['31-60']+=r.stock;
+                else if(age<=90) aging['60-90']+=r.stock;
+                else { aging['+90']+=r.stock; deadStockVal+=r.stock; }
+            });
+
+            const margin = totSales - totCost;
+            const marginP = totSales>0 ? ((margin/totSales)*100).toFixed(1) : 0;
+            const roi = totDisp>0 ? (((totSales-totDisp)/totDisp)*100).toFixed(0) : 0;
+            const turn = totStock>0 ? (totCost/totStock).toFixed(2) : 0; // Simple turnover
+            const avgCost = totQty>0 ? totCost/totQty : 0;
+            
+            // Sales per SqFt Calculation
+            const sqFtVal = (storeSales / STORE_SQ_FT).toFixed(2);
+
+            // Inventory Health Metrics
+            const deadStockPct = totStock>0 ? ((deadStockVal/totStock)*100).toFixed(1) : 0;
+            const dailySales = totSales/30; // approx 30 day view
+            const coverageWeeks = dailySales>0 ? ((totStock / (totCost/totSales * dailySales)) / 7).toFixed(1) : 0; // Approx weeks cover based on cost
+            // Sell-through: Units Sold / (Units Sold + Estimated Stock Units) -> Est Stock Units = StockVal / AvgCost
+            const estStockUnits = avgCost>0 ? totStock/avgCost : 0;
+            const sellThrough = (totQty + estStockUnits) > 0 ? ((totQty / (totQty + estStockUnits))*100).toFixed(1) : 0;
+
+            const fmt = n => n.toLocaleString();
+            
+            // Safe updating of text content
+            const setSafeText = (id, text) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = text;
+            };
+
+            setSafeText('kpi-sales', `EGP ${fmt(totSales)}`);
+            setSafeText('target-text', `${(totSales / appSettings.salesTarget * 100).toFixed(1)}% of Target`);
+            
+            const salesProgress = document.getElementById('sales-progress');
+            if (salesProgress) salesProgress.style.width = `${Math.min(totSales / appSettings.salesTarget * 100, 100)}%`;
+
+            setSafeText('kpi-qty', `${fmt(totQty)} Units`);
+            setSafeText('kpi-cogs', `EGP ${fmt(totCost)}`);
+            setSafeText('kpi-profit', `EGP ${fmt(margin)}`);
+            setSafeText('kpi-margin', `${marginP}%`);
+            setSafeText('kpi-roi', `${roi}%`);
+            setSafeText('kpi-display-cost-small', `EGP ${fmt(totDisp)}`);
+            setSafeText('kpi-turn', turn);
+            setSafeText('kpi-stock', `EGP ${fmt(totStock)}`);
+            setSafeText('kpi-dead-stock', `${deadStockPct}% Dead (>90d)`);
+            setSafeText('kpi-coverage', `${coverageWeeks} Weeks Cover`);
+            setSafeText('kpi-sellthrough', `${sellThrough}% Sell-Thru`);
+            setSafeText('kpi-avg-cost', `EGP ${fmt(Math.round(avgCost))}`);
+            setSafeText('kpi-sqft', `EGP ${fmt(sqFtVal)}`); // NEW
+
+            // Lists & Charts
+            renderListsAndCharts(data, aging);
+            renderTable(data);
+        }
+
+        function renderListsAndCharts(data, aging) {
+            const skuSales = {}, skuMargin = {}, brandMargin = {}, channelMargin = {}, dateSales = {}, catSales = {};
+            data.forEach(r => {
+                const k = r.product_title || 'Unknown';
+                const b = r.brand||'Other', ch = r.channel, m = r.sales - r.cogs;
+                if(!skuSales[k]) { skuSales[k]=0; skuMargin[k]={val:0, sales:0}; }
+                skuSales[k] += r.sales;
+                skuMargin[k].val += m; skuMargin[k].sales += r.sales;
+
+                if(!brandMargin[b]) brandMargin[b]=0; brandMargin[b]+=m;
+                if(!channelMargin[ch]) channelMargin[ch]=0; channelMargin[ch]+=m;
+                
+                if(!dateSales[r.date]) dateSales[r.date]=0; dateSales[r.date]+=r.sales;
+                if(!catSales[r.cat]) catSales[r.cat]=0; catSales[r.cat]+=r.cogs; // Cost share
+            });
+
+            // Top Revenue
+            const topRev = Object.entries(skuSales).sort((a,b)=>b[1]-a[1]).slice(0,10);
+            document.getElementById('top-sku-body').innerHTML = topRev.map((x,i) => `<tr class="border-b"><td class="py-1 w-6">${i+1}</td><td class="truncate max-w-[120px]" title="${x[0]}">${x[0]}</td><td class="text-right font-bold">${x[1].toLocaleString()}</td></tr>`).join('');
+
+            // Margin Killers (Lowest Margin %)
+            const killers = Object.entries(skuMargin).map(x => ({ name: x[0], pct: x[1].sales>0?(x[1].val/x[1].sales)*100:0 })).sort((a,b)=>a.pct-b.pct).slice(0,10);
+            document.getElementById('margin-killer-body').innerHTML = killers.map((x,i) => `<tr class="border-b"><td class="py-1 w-6 text-red-500">${i+1}</td><td class="truncate max-w-[120px]" title="${x.name}">${x.name}</td><td class="text-right font-bold text-red-600">${x.pct.toFixed(1)}%</td></tr>`).join('');
+
+            // Charts
+            updateChart('trendChart', 'line', Object.keys(dateSales).sort(), Object.keys(dateSales).sort().map(d=>dateSales[d]), 'Sales Trend', '#3b82f6');
+            updateChart('agingStockChart', 'bar', Object.keys(aging), Object.values(aging), 'Stock Value by Age', ['#10b981','#f59e0b','#f97316','#ef4444']);
+            updateChart('marginByBrandChart', 'bar', Object.keys(brandMargin), Object.values(brandMargin), 'Gross Margin', '#8b5cf6');
+            updateChart('marginByChannelChart', 'pie', Object.keys(channelMargin), Object.values(channelMargin), 'Margin Share', ['#3b82f6','#ec4899','#10b981']);
+            updateChart('catChart', 'doughnut', Object.keys(catSales), Object.values(catSales), 'Cost Share', ['#f59e0b','#ef4444','#3b82f6','#10b981','#8b5cf6']);
+            
+            // ROI Chart logic preserved separately or integrated if needed
+             const brandRoiData = {};
+             data.forEach(r => { if(r.display_cost>0) { const b=r.brand; if(!brandRoiData[b]) brandRoiData[b]={s:0, c:0}; brandRoiData[b].s+=r.sales; brandRoiData[b].c+=r.display_cost; }});
+             const roiLabels = Object.keys(brandRoiData);
+             const roiVals = roiLabels.map(b => ((brandRoiData[b].s - brandRoiData[b].c)/brandRoiData[b].c)*100);
+             updateChart('brandRoiChart', 'bar', roiLabels, roiVals, 'ROI %', '#6366f1');
+        }
+
+        function updateChart(id, type, labels, data, label, color) {
+            const ctx = document.getElementById(id)?.getContext('2d');
+            if(!ctx) return;
+            if(window[id] instanceof Chart) window[id].destroy();
+            window[id] = new Chart(ctx, { type: type, data: { labels: labels, datasets: [{ label: label, data: data, backgroundColor: color, borderColor: color, borderWidth: 1 }] }, options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: type!=='bar' } } } });
+        }
+
+        function renderTable(data) {
+            const tb = document.getElementById('table-body'); tb.innerHTML = '';
+            const h = document.getElementById('table-head');
+            let cols = `<tr><th>Date</th>`;
+            if(appSettings.showLocation) cols+=`<th>Loc</th>`;
+            cols+=`<th>Brand</th><th>Code</th><th>Product</th>`;
+            if(appSettings.showDisplay) cols+=`<th>Disp</th>`;
+            cols+=`<th class="text-right">Sales</th>`;
+            if(appSettings.showCost) cols+=`<th class="text-right">Cost</th>`;
+            if(appSettings.showROI) cols+=`<th class="text-right">ROI%</th>`;
+            if(appSettings.showSalesRep) cols+=`<th>Rep</th>`;
+            cols+=`<th class="text-right">Margin</th><th>Age</th><th>Act</th></tr>`;
+            h.innerHTML = cols;
+
+            data.slice().reverse().slice(0,50).forEach(r => {
+                const m = r.sales-r.cogs;
+                const roi = r.display_cost>0 ? ((r.sales-r.display_cost)/r.display_cost*100).toFixed(0) : 0;
+                let row = `<td>${r.date}</td>`;
+                if(appSettings.showLocation) row+=`<td>${r.location||r.channel}</td>`;
+                row+=`<td>${r.brand}</td><td class="text-xs font-mono text-slate-500">${r.sku_code||'-'}</td><td title="${r.product_title}" class="max-w-[150px] truncate block">${r.product_title||'-'}</td>`;
+                if(appSettings.showDisplay) row+=`<td>${r.display_type}</td>`;
+                row+=`<td class="text-right font-bold">${r.sales.toLocaleString()}</td>`;
+                if(appSettings.showCost) row+=`<td class="text-right text-xs text-red-500">${r.cogs.toLocaleString()}</td>`;
+                if(appSettings.showROI) row+=`<td class="text-right text-xs text-indigo-600">${roi}%</td>`;
+                if(appSettings.showSalesRep) row+=`<td class="text-xs">${r.sales_rep||'-'}</td>`;
+                row+=`<td class="text-right text-xs text-emerald-600 font-bold">${m.toLocaleString()}</td><td class="text-center text-xs">${r.stock_age_days||0}d</td><td class="text-center"><button onclick="deleteRow(${r.id})" class="text-red-500"><i class="fas fa-trash"></i></button></td>`;
+                const tr = document.createElement('tr'); tr.className="border-b hover:bg-slate-50 text-sm"; tr.innerHTML=row;
+                tb.appendChild(tr);
+            });
+        }
+        
+        initApp();
+    </script>
+
+</body></html>
